@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun add:*)",
+      "Bash(bun run:*)",
+      "Bash(./node_modules/.bin/tsc --noEmit)",
+      "Bash(bunx tsc:*)",
+      "Bash(openssl rand:*)",
+      "Bash(curl -s http://localhost:3000/health)"
+    ]
+  }
+}
